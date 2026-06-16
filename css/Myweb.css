@@ -1,0 +1,320 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("../img/the-first-take.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: rgba(0,0,0,0.7);
+    background-blend-mode: multiply;
+    color: white;
+    font-family: "Microsoft JhengHei", sans-serif;
+    animation: fadeInUp 3s ease-out;
+}
+
+/* 標題 */
+h1,h2{
+    text-align: center;
+    width: 100%;
+}
+
+h1{
+    margin-bottom: 60px;
+}
+
+/* 導覽區 */
+/* 導覽區 */
+.row{
+    width: 80%;
+    max-width: 1200px;
+    margin: 40px auto;
+
+    display: grid;
+
+    /* 響應式排版 */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+}
+
+/* 每張卡片 */
+.column{
+    text-decoration: none;
+}
+
+/* 圖片 */
+.box{
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 14 / 15;
+
+    background-size: cover;
+    background-position: center top;
+
+    border: 3px solid #fff;
+    border-radius: 8px;
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+.box:hover{
+    transform: scale(1.03);
+    transform: translateY(10px);
+}
+
+.box:hover{
+    transform: scale(1.03);
+}
+
+/* 歌手名稱 */
+.overlay{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 50px;
+
+    background: rgba(0,0,0,0.7);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.entryTable{
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+
+.entryTable th,
+.entryTable td{
+    padding: 12px 18px;
+    text-align: center;
+}
+
+.entryLeft td{
+    text-align: center;
+     padding: 12px 18px;
+}
+
+.entryLeft th{
+    text-align: center;
+     padding: 12px 18px;
+}
+
+.entryTable th{
+    background: rgba(255,255,255,0.15);
+    font-weight: bold;
+
+}
+
+.entryTable tr{
+    background: rgba(0,0,0,0.4);
+}
+
+/*宇多田光*/
+body.utada{
+    background-image: url("../img/utada-bg.png")!important;
+    background-attachment: scroll;
+}
+
+/*米津*/
+body.yonezu{
+    background-image: url("../img/yonezu-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*YOASOBI*/
+body.yoasobi{
+    background-image: url("../img/yoasobi-bg.jpg")!important;
+    background-attachment: scroll;
+}
+
+/*n-buna*/
+body.nbuna{
+    background-image: url("../img/nbuna.png")!important;
+    background-attachment: scroll;
+}
+
+/*sakanaction*/
+body.sakanaction{
+    background-image: url("../img/sakanaction2.png")!important;
+    background-attachment: scroll;
+}
+/*優里*/
+body.yuuri{
+    background-image: url("../img/yuuri-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*vanudy*/
+body.vaundy{
+    background-image: url("../img/Vanudy-bg.png")!important;
+    background-attachment: scroll;
+}
+/*lisa*/
+body.lisa{
+    background-image: url("../img/lisa-bg.png")!important;
+    background-attachment: scroll;
+}
+/*milet*/
+body.milet{
+    background-image: url("../img/milet-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*imase*/
+body.imase{
+    background-image: url("../img/imase-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*natori*/
+body.natori{
+    background-image: url("../img/natori-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*AKASAKI*/
+body.akasaki{
+    background-image: url("../img/Akasaki-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*sawano*/
+body.sawano{
+    background-image: url("../img/sawano-bg.png")!important;
+    background-attachment: scroll;
+}
+/*mga*/
+body.mga{
+    background-image: url("../img/mga-bg.jpg")!important;
+    background-attachment: scroll;
+}
+/*kinggnu*/
+body.kinggnu
+{
+    background-image: url("../img/kinggnu-bg.jpg")!important;
+    background-attachment: scroll;
+}
+
+.bio-section {
+    text-align: center;
+}
+
+
+main,
+.row,
+#content,
+nav.row,
+.bio-section{
+    width: 80%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.feedback-form{
+    width: 80%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.feedback-form input,
+.feedback-form textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.feedback-form input[type="submit"]{
+    display: block;
+    margin: 20px auto;
+
+    padding: 12px 30px;
+
+    background: #444;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.feedback-form input[type="submit"]:hover{
+    transform: scale(1.05);
+    background: #666;
+}
+input[type="button"] {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 0 rgba(255,255,255,0);
+}
+
+/* 滑鼠移上去 */
+input[type="button"]:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(255,255,255,0.6);
+    background: #f5f5f5;
+}
+
+/* 按下去效果 */
+input[type="button"]:active {
+    transform: scale(0.95);
+    box-shadow: 0 0 5px rgba(255,255,255,0.3);
+}
+
+
+
+/* 置中用 */
+footer{
+    text-align: center;
+}
+
+/* 1. 針對「所有 footer 內的連結」進行基礎重置 */
+.footer a {
+    text-decoration: none; /* 移除所有底線 */
+    color: inherit;       /* 繼承文字顏色 */
+}
+
+.footer a.back-btn {
+    display: inline-block !important;
+    margin: 20px auto !important;
+    padding: 15px 30px !important;
+    background-color: #ffcc00 !important; /* 金黃色 */
+    color: #000 !important;              /* 字變黑色 */
+    font-size: 20px !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+    border-radius: 50px !important;
+    border: none !important;
+}
+
+
+.footer .back-btn:hover {
+    transform: scale(1.1);
+    background-color: #fff !important;
+}
+
+
+
+
+
+
